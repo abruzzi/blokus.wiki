@@ -1,1 +1,3 @@
-http://www.progtools.org/games/tutorials/ai_contest/minmax_contest.pdf
+-  http://www.progtools.org/games/tutorials/ai_contest/minmax_contest.pdf
+-  https://www.ntu.edu.sg/home/ehchua/programming/java/JavaGame_TicTacToe_AI.html
+-  http://www.yuanjiang.me/blokus/2014/9/9/algorithms-for-blokus
